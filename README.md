@@ -4,7 +4,7 @@ A userscript that adds a **⬇︎ Download all files (ZIP)** button to any Moodl
 
 Built for **Safari on macOS**: no browser extension from a store, no special permissions, just one file.
 
-*🇮🇹 Italiano: aggiunge alle pagine dei corsi Moodle un pulsante che scarica tutte le risorse in un unico ZIP. Il pulsante appare in italiano se il browser è in italiano. Le istruzioni di installazione sono qui sotto in inglese ma i passaggi sono gli stessi.
+Aggiunge alle pagine dei corsi Moodle un pulsante che scarica tutte le risorse in un unico ZIP. Il pulsante appare in italiano se il browser è in italiano. Le istruzioni di installazione sono qui sotto in inglese ma i passaggi sono gli stessi.
 
 ## Features
 
