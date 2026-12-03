@@ -61,3 +61,7 @@ Course materials belong to the teachers and the university. Use this script for 
 ## License
 
 [MIT](LICENSE)
+
+---
+
+P. – I hope this will be useful for everyone <3
